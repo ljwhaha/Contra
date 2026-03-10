@@ -1,0 +1,14 @@
+{
+  "name": "contra",
+  "version": "1.0.0",
+  "description": "魂斗罗致敬版 - 复古横版射击游戏",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
